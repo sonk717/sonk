@@ -1,0 +1,39 @@
+site_name: "sonk's BLOG"
+site_description: 记录学习、思考与生活的片段。
+site_url: https://sonk717.github.io/sonk/
+use_directory_urls: false
+theme:
+  name: material
+  language: zh
+  custom_dir: overrides
+  font: false
+  favicon: assets/mark.svg
+plugins: []
+hooks:
+  - journal.py
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.tasklist
+  - pymdownx.details
+extra:
+  default_style: coast
+  sections:
+    study:
+      name: 学习笔记
+      en: Study Notes
+      intro: 课程笔记、技术探索与项目实践
+      icon: book
+    notes:
+      name: 随手记
+      en: Field Notes
+      intro: 随手记下的问题、发现和灵感
+      icon: pen
+    life:
+      name: 闲言碎语
+      en: Journal
+      intro: 读书随想、日常见闻与生活片段
+      icon: coffee
